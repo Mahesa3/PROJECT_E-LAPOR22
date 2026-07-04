@@ -1,0 +1,28 @@
+.Alur
+{
+    display: block;
+    margin: auto;
+    text-align: center;
+}
+.Alur img
+{
+    display: block;
+    margin: auto;
+    text-align: center;
+    width: auto;
+    height: auto;
+}
+.Alur h2
+{
+    display: block;
+    margin: auto;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.Alur p
+{
+    display: block;
+    margin: auto;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;   
+}

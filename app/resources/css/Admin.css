@@ -1,0 +1,141 @@
+body{
+    background: white;
+}
+.HEADER
+{
+    margin: auto;
+    text-align: center;
+    display: block;
+}
+.HEADER h1
+{
+    margin: auto;
+    text-align: center;
+    display: block;
+    font-family: 'Times New Roman', Times, serif;
+}
+.HEADER img{
+    margin: auto;
+    text-align: center;
+    display: block;
+    width: 15%;
+    border-radius: 10px;
+}
+.CONTAINER{
+    margin: auto;
+    text-align: center;
+    display: block;
+}
+.CONTAINER h1{
+    margin: auto;
+    text-align: center;
+    display: block;
+    font-family: sans-serif;
+}
+.CONTAINER p{
+    margin: auto;
+    text-align: center;
+    display: block;
+    font-family: sans-serif;
+}
+.CONTAINER form
+{
+    margin: auto;
+    text-align: center;
+    width:100%;
+}
+.CONTAINER .Dashboard{
+    margin:auto;
+    text-align: center;
+    width:100%;
+}
+.CONTAINER td{
+    margin: auto;
+    text-align: center;
+    border:solid black;
+    border-left: none;
+    border-right: none;
+    border-top-style:inherit;
+    border-bottom-style:inset;
+    width:50%;
+    padding: 0.75%;
+}
+.CONTAINER .Pages
+{
+    margin: auto;
+    height: fit-content;
+    border: solid;
+    border-color: lightblue;
+    overflow-y: scroll;
+}
+.CONTAINER .Dashboard button[type="submit"]
+{
+    margin: auto;
+    text-align: center;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: white;
+    border: solid;
+    width: 100%;
+    border-color: purple;
+    padding: 1.2%;
+    border-radius: 15px;
+    outline: none;
+    background: purple;
+    box-shadow: 2px 2px 2px black;
+}
+.FOOTER
+{
+    text-align: center;
+    border: solid;
+    border-color: black;
+    background: fixed;
+    width: 100%;
+    height: auto;
+    position: relative;
+    display: block;
+    float: inline-end;
+    background-color: lightgray;
+}
+.FOOTER a{
+    text-align: center;
+    margin: auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    font-weight: bold;
+    outline: none;
+    padding-bottom: auto;
+    text-decoration: none;
+    display: inline-block;
+    color:purple;
+    font-size: x-large;
+    font-weight: bold;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+.CONTAINER button:active
+{
+    color: gray;
+    box-shadow: 0.5px 0.5px 0.5px black;
+}
+.CONTAINER table td
+{
+    width: 10%;
+}
+.CONTAINER table .pelapor{
+    width: 30%;
+    padding: 0.5%;
+    text-align: left;
+}
+.CONTAINER table .waktu
+{
+    width: 15%;
+    padding: 0.5%;
+    text-align: center;
+}
+.CONTAINER table .tkp{
+    width: 15%;
+    padding: 0.5%;
+    text-align: left;
+}

@@ -1,0 +1,189 @@
+body{
+    background: blue;
+}
+.DASHBOARD .ico{
+    border:black;
+}
+.DASHBOARD{
+    text-align: center;
+    display: inline-block;
+    font-size: x-large;
+}
+.DASHBOARD .Header table .user
+{
+    margin: auto;
+    text-align: center;
+    background: lightyellow;
+    color:darkblue;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    font-family: Times New Roman;
+    font-size: x-large;
+    font-weight: bold;
+}
+.DASHBOARD .Header table
+{
+    padding-top:5%;
+    width:100%;
+    margin:auto;
+    text-align: left;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+}
+.DASHBOARD .Header h3{
+    letter-spacing: 2px;
+    font-family: Times New Roman;
+    font-size: x-large;
+}
+.DASHBOARD .Header th{
+    margin: auto;
+    display: block;
+    font-family: Times New Roman;
+    font-size: x-large;
+    font-weight: bold;
+    text-align: center;
+}
+.DASHBOARD img{
+    width: 25%;
+    border: black;
+    border:solid;
+    border-radius: 20px;
+}
+.DASHBOARD .Header{
+    text-align: left;
+    display: inline-block;
+    margin:auto;
+    width:29%;
+    min-height: fit-content;
+    height: 175%;
+    background:lightblue;
+    color:white;
+    border-color:black;
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+    border-radius: 5px;
+}
+.DASHBOARD .Content{
+    float: right;
+    text-align: center;
+    display: block;
+    border-color:black;
+    border-radius: 5px;
+    width: 69.5%;
+    height: 175%;
+    background-color: white;
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+}
+.DASHBOARD .Footer{
+    display: inline-block;
+    margin:auto;
+    border: solid;
+    background:lightgray;
+    text-align: center;
+    height: auto;
+    width: 100%;
+}
+.DASHBOARD .Footer a
+{
+    text-align: center;
+    margin: auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    outline: none;
+    padding-bottom: auto;
+    text-decoration: none;
+    display: inline-block;
+    color:purple;
+    font-size: x-large;
+    font-weight: bold;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+.DASHBOARD .Content button{
+    margin: auto;
+    text-align: center;
+    display: inline-block;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    border: double;
+    border-radius: 15px;
+    border-color: purple;
+    padding:2%;
+    width: 75%;
+    outline: none;
+    background: purple;
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+}
+.DASHBOARD .Content .LOGOUT
+{
+    margin: auto;
+    text-align: center;
+    display: inline-block;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    border: double;
+    border-radius: 15px;
+    padding:2%;
+    width: 50%;
+    outline: none;
+    background-color: black;
+}
+.DASHBOARD .Content h2{
+    letter-spacing:10px;
+    font-family: Times New Roman;
+}
+.DASHBOARD .INFO
+{
+    margin:2.5%;
+    padding:1%;
+    height:fit-content;
+    text-align: left;
+    font-size: x-large;
+    width: auto;
+    border: solid;
+    border-color:black;
+    border-radius:2%;
+    overflow:scroll;
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+}
+.DASHBOARD .INFO p{
+    text-align: center;
+    background-color:yellow;
+    font-family: Times New Roman;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color:darkblue;
+}
+.DASHBOARD .Footer button{
+    margin: auto;
+    text-align: center;
+    display: inline-block;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    border: double;
+    border-radius: 15px;
+    border-color: purple;
+    padding:2%;
+    width: 30%;
+    outline: none;
+    background: purple;
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+}
+.DASHBOARD .Footer form{
+    background:black;
+    margin:auto;
+    text-align: center;
+    width: 100%;
+    padding:3%;
+}
+.DASHBOARD .Content button:active
+{
+    color:gray;
+    box-shadow: 0.5px 0.5px 0.5px rgb(0, 0, 0);
+}
+.DASHBOARD .Footer button:active
+{
+    color:gray;
+    box-shadow: 0.5px 0.5px 0.5px rgb(0, 0, 0);
+}

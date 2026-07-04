@@ -1,0 +1,182 @@
+.Reload
+{
+    display: block;
+    margin: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-large;
+    font-weight: bold;
+}
+.Reload .Refresh
+{
+    width: 50%;
+    height:auto;
+}
+.Searching
+{
+    width: 100%;
+    border: none;
+}
+h3{
+    margin: auto;
+    text-align: center;
+    display: block;
+    padding: 1%;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    background: blueviolet;
+    color: black;
+}
+.Searching td
+{
+    width: 45%;
+}
+.Searching .Input 
+{
+    width: 45%;
+}
+.Searching input
+{
+    width: 100%;
+    padding: 1%;
+    border: solid;
+    border-radius: 5px;
+    border-color: black;
+    color:black;
+    padding:1.2%;
+    outline: none;
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+    margin: auto;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+.Searching .Proccess
+{
+    width:15%;
+}
+.Searching select
+{
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    width: 100%;
+    padding: 1.8%;
+    border-color: black;
+    border-radius: 5px;
+}
+.Searching .search
+{
+    font-size: medium;
+    color:white;
+    background-color: rgb(207, 90, 90);
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+    border: solid;
+    border-color: rgb(207, 90, 90);
+    border-radius: 5px;
+    margin: auto;
+    width:100%;
+    padding: 1.8%;
+    text-align: center;
+}
+.Searching button{
+    font-size: large;
+    color:white;
+    background-color: rgb(207, 90, 90);
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+    border: solid;
+    border-color: rgb(207, 90, 90);
+    border-radius: 10px;
+    margin: auto;
+    width:100%;
+    padding: 1.2%;
+    text-align: center;
+}
+.Terdaftar table
+{
+    border: none;
+    margin: auto;
+    text-align: center;
+    padding: 1%;
+    width: 100%;
+    height: fit-content;
+    border: black;
+}
+.Terdaftar table .id{
+    width: 8%;
+    padding: 1%;
+    text-align: center;
+}
+.Terdaftar table .username{
+    width: 20%;
+    padding: 0.5%;
+    text-align: left;
+}
+.Terdaftar table .nomor{
+    width: 15%;
+    padding: 0.5%;
+    text-align: left;
+}
+.Terdaftar table .alamat{
+    width: 55%;
+    padding: 0.5%;
+    text-align: center;
+}
+.Terdaftar table .title
+{
+    text-align: center;
+}
+.Reload h1{
+    margin: auto;
+    text-align: center;
+    display: block;
+    padding: 1%;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: black;
+}
+.Reload img
+{
+    width:15%;
+    display: block;
+    margin: auto;
+    text-align: center;
+    animation: loading 4s infinite;
+}
+.Reload p{
+    margin: auto;
+    text-align: center;
+    display: block;
+    padding: 1%;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    background: blueviolet;
+    color: black;
+}
+@keyframes loading{
+    from{transform: rotate(0);}
+    to{transform: rotate(179);}
+}
+.Cetakan{
+    margin: auto;
+    text-align: center;
+    padding: 1%;
+    display: block;
+}
+.Cetakan img{
+    width: 30%;
+    height: auto;
+}
+.Special button{
+    font-size: medium;
+    color:white;
+    background-color: rgb(207, 90, 90);
+    box-shadow: 2px 2px 2px rgb(0, 0, 0);
+    border: solid;
+    border-color: rgb(207, 90, 90);
+    border-radius: 10px;
+    margin: auto;
+    width:100%;
+    padding: 1.2%;
+    text-align: center;
+}
